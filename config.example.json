@@ -1,0 +1,26 @@
+{
+  "device_name": "Pi-BT-KVM",
+  "appearance": 960,
+  "keyboard_event": "/dev/input/event2",
+  "mouse_event": "/dev/input/event0",
+  "mouse_extra_event": "/dev/input/event1",
+  "switch_combo": "CTRL+ALT+1/2/3",
+  "slots": [
+    {
+      "label": "Slot1",
+      "address": ""
+    },
+    {
+      "label": "Slot2",
+      "address": ""
+    },
+    {
+      "label": "Slot3",
+      "address": ""
+    }
+  ],
+  "logging": {
+    "level": "INFO",
+    "file": "/var/log/bt-kvm.log"
+  }
+}

@@ -1,0 +1,16 @@
+
+[Unit]
+Description=Bluetooth KVM (BLE HID) for Pi Zero W
+After=bluetooth.target network.target
+Requires=bluetooth.service
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/bt-kvm
+ExecStart=/usr/bin/python3 /home/pi/bt-kvm/kvm_daemon.py
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
